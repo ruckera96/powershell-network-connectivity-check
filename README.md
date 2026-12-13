@@ -59,3 +59,5 @@ This confirmed that the computer could establish a TCP connection to `www.micros
 - This test checks connectivity to a public website; it is not a vulnerability scan or penetration test.
 - Share only sanitized output. Remove public or private IP addresses, device names, usernames, and other identifying network details from screenshots before posting.
 - Do not include passwords, Wi-Fi credentials, tokens, or private network configuration in this repository.
+
+network-check-1-redacted.PNG network-check-2-redacted..PNG
