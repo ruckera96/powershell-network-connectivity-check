@@ -60,4 +60,8 @@ This confirmed that the computer could establish a TCP connection to `www.micros
 - Share only sanitized output. Remove public or private IP addresses, device names, usernames, and other identifying network details from screenshots before posting.
 - Do not include passwords, Wi-Fi credentials, tokens, or private network configuration in this repository.
 
-network-check-1-redacted.PNG network-check-2-redacted..PNG
+## Screenshots
+
+![Network configuration check](network-check-1-redacted.PNG)
+
+![Connectivity test](network-check-2-redacted..PNG)
